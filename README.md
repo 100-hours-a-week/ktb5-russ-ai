@@ -16,7 +16,7 @@ KTB 5기 인공지능 과정 russ.lim(임승우) 입니다.
 ### weekly challenge
 
 #### weekly challenge 1 - CLI 프로그램 만들기
-진행중
+CLI로 동작하는 프로그램 만들기
 
 ### mini quest
 
